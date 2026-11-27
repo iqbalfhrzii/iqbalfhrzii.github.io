@@ -3,20 +3,20 @@ import React from 'react';
 export default function AboutPage() {
   return (
     <div className="min-h-screen pt-28 pb-20 px-6 md:px-12 max-w-6xl mx-auto flex flex-col gap-12 animate-in fade-in slide-in-from-bottom-8 duration-700 pointer-events-auto">
-      
+
       {/* Header Section */}
       <div className="w-full flex flex-col md:flex-row gap-8 md:gap-12 items-center md:items-stretch">
-        
+
         {/* Photo Card Template */}
         <div className="w-full md:w-1/3 max-w-[300px] md:max-w-none aspect-[3/4] glass-strong p-3 rounded-[32px] relative overflow-hidden group transition-transform duration-500 hover:-translate-y-2 hover:shadow-2xl">
           {/* Image Placeholder (Nanti ganti div ini dengan tag img) */}
           <div className="absolute inset-3 bg-gradient-to-br from-white/10 to-white/5 rounded-[20px] border border-white/10 flex items-center justify-center overflow-hidden">
             <span className="text-white/30 font-body text-xs tracking-[0.2em] uppercase text-center px-4">Insert Photo Here</span>
           </div>
-          
+
           {/* Card Info Overlay */}
           <div className="absolute bottom-6 left-6 right-6 z-10 glass p-4 rounded-2xl border border-white/20 transition-all duration-500 group-hover:translate-y-[-4px] group-hover:bg-white/10">
-            <h3 className="font-display text-xl font-bold text-white mb-1">Iqbal Fahrozi</h3>
+            <h3 className="font-display text-xl font-bold text-white mb-1">Iqbal Fahrozi 2</h3>
             <p className="font-body text-xs text-white/60 tracking-wider">Creative Developer</p>
           </div>
         </div>
@@ -31,11 +31,11 @@ export default function AboutPage() {
             Hi, I'm <span className="gradient-text">Iqbal</span>.
           </h1>
           <p className="font-body text-sm md:text-base text-white/70 leading-relaxed mb-4">
-            I'm a passionate developer who loves creating beautiful and interactive web experiences. 
+            I'm a passionate developer who loves creating beautiful and interactive web experiences.
             I believe in the power of design and technology working together to build something extraordinary.
           </p>
           <p className="font-body text-sm md:text-base text-white/70 leading-relaxed">
-            Based in Indonesia, my journey in tech started with a curiosity for how things work on the internet. 
+            Based in Indonesia, my journey in tech started with a curiosity for how things work on the internet.
             Today, I focus on building accessible, inclusive products and digital experiences that leave a lasting impression.
           </p>
         </div>
@@ -43,7 +43,7 @@ export default function AboutPage() {
 
       {/* Details Grid Section */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
+
         {/* Education & Experience */}
         <div className="glass-strong p-8 rounded-[32px]">
           <h3 className="font-display text-xl font-bold text-white mb-6 flex items-center gap-3">
@@ -51,7 +51,7 @@ export default function AboutPage() {
             Experience & Education
           </h3>
           <div className="flex flex-col gap-6">
-            
+
             {/* Item 1 */}
             <div className="relative pl-6 border-l border-white/10">
               <div className="absolute w-3 h-3 bg-indigo-500 rounded-full -left-[6.5px] top-1"></div>
